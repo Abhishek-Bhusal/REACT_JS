@@ -4,6 +4,12 @@ const employees = [
     name: "Abhishek",
     email: "emp1@123",
     password: "123",
+    taskCount: {
+      active: 1,
+      completed: 2,
+      failed: 0,
+      newTask: 1
+    },
     tasks: [
       {
         taskNumber: 1,
@@ -31,12 +37,12 @@ const employees = [
         taskNumber: 3,
         active: false,
         newTask: false,
-        completed: false,
-        failed: true,
-        title: "Client banner redesign",
-        description: "Missed deadline for banner submission.",
+        completed: true,
+        failed: false,
+        title: "Finalize color palette",
+        description: "Create final approved color scheme for marketing materials.",
         category: "design",
-        date: "2025-10-20"
+        date: "2025-10-25"
       }
     ]
   },
@@ -45,6 +51,12 @@ const employees = [
     name: "Rohit",
     email: "rohitt@example.com",
     password: "123",
+    taskCount: {
+      active: 2,
+      completed: 1,
+      failed: 0,
+      newTask: 2
+    },
     tasks: [
       {
         taskNumber: 1,
@@ -70,14 +82,14 @@ const employees = [
       },
       {
         taskNumber: 3,
-        active: false,
-        newTask: false,
+        active: true,
+        newTask: true,
         completed: false,
-        failed: true,
-        title: "Refactor dashboard code",
-        description: "Incomplete refactor of analytics dashboard.",
+        failed: false,
+        title: "Implement dark mode toggle",
+        description: "Add frontend support for theme switching.",
         category: "development",
-        date: "2025-10-18"
+        date: "2025-11-03"
       }
     ]
   },
@@ -86,12 +98,18 @@ const employees = [
     name: "Priya",
     email: "priya@example.com",
     password: "123",
+    taskCount: {
+      active: 0,
+      completed: 2,
+      failed: 1,
+      newTask: 0
+    },
     tasks: [
       {
         taskNumber: 1,
-        active: true,
-        newTask: true,
-        completed: false,
+        active: false,
+        newTask: false,
+        completed: true,
         failed: false,
         title: "Plan Q4 marketing campaign",
         description: "Brainstorm and outline promotional strategy for Q4.",
@@ -127,6 +145,12 @@ const employees = [
     name: "Anjali",
     email: "anjali@example.com",
     password: "123",
+    taskCount: {
+      active: 1,
+      completed: 1,
+      failed: 1,
+      newTask: 1
+    },
     tasks: [
       {
         taskNumber: 1,
@@ -168,13 +192,19 @@ const employees = [
     name: "Vikram",
     email: "vikram@example.com",
     password: "123",
+    taskCount: {
+      active: 0,
+      completed: 1,
+      failed: 2,
+      newTask: 0
+    },
     tasks: [
       {
         taskNumber: 1,
-        active: true,
-        newTask: true,
+        active: false,
+        newTask: false,
         completed: false,
-        failed: false,
+        failed: true,
         title: "Prepare project documentation",
         description: "Document all API endpoints for internal review.",
         category: "other",
@@ -205,6 +235,7 @@ const employees = [
     ]
   }
 ];
+
 
 const admin = [
   {

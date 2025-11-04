@@ -1,13 +1,15 @@
 import React from 'react'
 import TaskCountList from './TaskCountList'
 
-const TaskList = () => {
+const TaskList = ({data}) => {
+  
+  
   return (
     <div className='px-9 py-6 gap-5 flex'>
-        <TaskCountList />
-        <TaskCountList />
-        <TaskCountList />
-        <TaskCountList />
+        <TaskCountList taskCount ={data.taskCount.newTask} task='New Task' />
+        <TaskCountList taskCount ={data.taskCount.completed} task='Completed Tasks'/>
+        <TaskCountList taskCount ={data.taskCount.active} task='Accepted Tasks'/>
+        <TaskCountList taskCount ={data.taskCount.failed} task='Failed Tasks'/>
     </div>
   )
 }

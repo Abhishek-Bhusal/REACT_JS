@@ -11,13 +11,13 @@ const App = () => {
   const [loggedInUserData, setLoggedInUserData] = useState(null)
   const authData = useContext(AuthContext)
 
-  useEffect(() => {
-    const loggedInUser = localStorage.getItem('loggedInUser')
+  // useEffect(() => {
+  //   const loggedInUser = localStorage.getItem('loggedInUser')
 
-    if (loggedInUser) {
-      setUser(loggedInUser.role)
-    }
-  }, [authData])
+  //   if (loggedInUser) {
+  //     setUser(loggedInUser.role)
+  //   }
+  // }, [authData])
 
   const handleLogin = (email, password) => {
     if (email == "admin@123" && password == '123') {
@@ -35,7 +35,8 @@ const App = () => {
     }
   }
 
-  
+
+ 
 
   return (
     <>
@@ -47,6 +48,8 @@ const App = () => {
       ) : user === 'employee' ? (
         <EmployeeDash data={loggedInUserData} />
       ) : null}
+
+      
 
 
 

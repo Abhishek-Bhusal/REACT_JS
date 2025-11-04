@@ -1,4 +1,5 @@
 import React from 'react'
+import CompleteTask from './CompleteTask'
 
 const TaskCard = () => {
   return (
@@ -12,6 +13,8 @@ const TaskCard = () => {
       <h2 className='font-bold text-xl'> Do Your Homwork</h2>
       <h4 className='mt-2 '>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Reiciendis quae, ipsum dolore minus molestias voluptates.</h4>
       </div>
+
+      <CompleteTask />
     </div>
   )
 }
