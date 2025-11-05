@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 
-const Header = ({ data }) => {
+const Header = ({ data, setUser }) => {
 
 
 
@@ -8,7 +8,7 @@ const Header = ({ data }) => {
 
   const logout = ()=> {
     localStorage.setItem('loggedInUser', '')
-    window.location.reload()
+    setUser('')
   }
 
   return (

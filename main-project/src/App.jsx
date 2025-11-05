@@ -6,7 +6,9 @@ import { getLocalStorage, setLocalStorage } from './utils/localStorage'
 import { AuthContext } from './context/AuthProvider'
 
 const App = () => {
-
+  
+  
+  
   const [user, setUser] = useState(null)
   const [loggedInUserData, setLoggedInUserData] = useState(null)
   const authData = useContext(AuthContext)
@@ -23,6 +25,8 @@ const App = () => {
     
     
   }, [])
+
+  
 
   const handleLogin = (email, password) => {
     if (email == "admin@123" && password == '123') {
@@ -41,7 +45,7 @@ const App = () => {
     }
   }
   
-  setLocalStorage()
+  
 
  
 
@@ -53,7 +57,7 @@ const App = () => {
       ) : user === 'admin' ? (
         <AdminDash setUser={setUser} data={loggedInUserData} />
       ) : user === 'employee' ? (
-        <EmployeeDash data={loggedInUserData} />
+        <EmployeeDash data={loggedInUserData} setUser={setUser} />
       ) : null}
 
       

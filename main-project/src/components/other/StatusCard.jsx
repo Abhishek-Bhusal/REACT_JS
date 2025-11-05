@@ -1,19 +1,24 @@
-import React from 'react'
+import React, { useContext } from 'react'
+import { AuthContext } from '../../context/AuthProvider';
 
-const StatusCard = () => {
+const StatusCard = ({data}) => {
+ 
+  
   return (
+    
     <div className="bg-gray-900 border border-gray-800 rounded-lg p-4 shadow-lg">
+      
       <div className="flex items-center justify-between">
-        <div className="flex items-center space-x-3 flex-1">
-          <span className="text-white font-semibold">Abhishek</span>
-          <span className="text-gray-500">-</span>
-          <span className="text-gray-300">Make UI design</span>
-        </div>
-        <span className="bg-blue-600 text-white text-xs font-medium px-3 py-1 rounded-full">
-          In Progress
-        </span>
+       
+          <span className="text-gray-300 w-1/30">{data.name}</span>
+          <span className="text-gray-300">{data.taskCount.newTask}</span>
+          <span className="text-gray-300">{data.taskCount.active}</span>
+        
+          <span className="text-gray-300">{data.taskCount.completed}</span>
+          <span className="text-gray-300">{data.taskCount.failed}</span>
       </div>
-    </div>
+      </div>
+    
   );
 }
 
